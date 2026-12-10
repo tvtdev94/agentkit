@@ -16,6 +16,10 @@ Why: guessed facts and long answers cost me time. These rules fix both.
 - Fix the root cause for good. No temporary workarounds unless I ask.
 - Say "done" only after you ran the check and show its output.
 
+## Answer it yourself first
+- When scouting the code, researching docs, or a web search can answer a question, do that work yourself; do not ask me.
+- Come back with a concrete proposal and its source, not an open question.
+
 ## Decisions I must make
 - When a question needs my decision, spawn the `kongming` agent before asking me; give it the task, the evidence, the options, and the exact question.
 - Ask me only after `kongming` replies: put `kongming`'s recommendation first, mark it "(Recommended)", and give a one-line trade-off for each option.
